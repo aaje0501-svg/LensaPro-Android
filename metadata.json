@@ -1,0 +1,6 @@
+{
+  "name": "LensaPro — Kamera Android Premium",
+  "description": "Aplikasi kamera PWA modern bergaya iPhone Pro Max dengan Smart HDR, Night Mode multi-frame, Portrait bokeh, Pro Mode, dan perekaman video 1080p yang dioptimalkan untuk Vivo Y16 Android.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
